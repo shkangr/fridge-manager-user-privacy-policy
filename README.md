@@ -1,1 +1,0 @@
-# fridge-manager-user-privacy-policy
